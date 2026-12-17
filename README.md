@@ -415,7 +415,7 @@ If you use this code, please cite the paper:
 @article{kumar2025multistage,
   title   = {High Capacity Reversible Data Hiding using Multistage Bidirectional Histogram Shifting Without Communication Overhead},
   author  = {Kumar, Sanjay and Surendra, K V and Shruthikeerthi, K J and Walia, Gurjit Singh and Singh, Kanwalpreet},
-  journal = {IEEE Transactions on Image Processing},
+  journal = {Signal Processing:Image Communication},
   note    = {Update volume, pages and year after publication}
 }
 ```

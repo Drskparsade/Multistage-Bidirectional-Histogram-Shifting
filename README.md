@@ -423,9 +423,9 @@ If you use this code, please cite the paper:
 Related earlier work by the same group:
 
 - S. Kumar, G. S. Walia, A. Gupta, "An efficient technique for reversible data hiding using bidirectional histogram shifting and multistage embedding," *Engineering Applications of Artificial Intelligence*, 2025.
-- DOI  : 10.1016/j.engappai.2025.110986
+ DOI  : 10.1016/j.engappai.2025.110986
 - S. Kumar, G. S. Walia, A. Gupta, "A multistage high-capacity reversible data hiding technique without overhead communication," *Defence Science Journal*, vol. 73, no. 6, pp. 688-698, 2023.
-- DOI  :  10.14429/dsj.73.5.18991
+ DOI  :  10.14429/dsj.73.5.18991
 
 ---
 
